@@ -1,0 +1,15 @@
+{
+  "name": "guess-number-game",
+  "version": "1.0.0",
+  "description": "Утилита командной строки для игры 'Загадай число'",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["game", "cli", "guess"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "yargs": "^18.0.0"
+  }
+}
