@@ -57,17 +57,17 @@ yargs(hideBin(process.argv))
         "Добавить время к текущей дате",
         (yargs) => {
             return yargs
-                .option("days", {
+                .option("date", {
                     alias: "d",
                     type: "number",
                     description: "Количество дней для добавления",
                 })
-                .option("months", {
+                .option("month", {
                     alias: ["m", "month"],
                     type: "number",
                     description: "Количество месяцев для добавления",
                 })
-                .option("years", {
+                .option("year", {
                     alias: ["y", "year"],
                     type: "number",
                     description: "Количество лет для добавления",
